@@ -1,0 +1,258 @@
+[
+  {
+    "question": "What is the minimum fixed deposit amount?",
+    "expected_source": "sample_1.pdf",
+    "answerable": true,
+    "expected_section": "Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+    "expected_answer_facts": [
+      "₹1,000"
+    ]
+  },
+  {
+    "question": "What FD rate does a senior citizen get on a one-year deposit?",
+    "expected_source": "sample_1.pdf",
+    "answerable": true,
+    "expected_section": "Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+    "expected_answer_facts": [
+      "8.00% p.a.",
+      "60 years and above"
+    ]
+  },
+  {
+    "question": "What penalty applies if I prematurely close my fixed deposit?",
+    "expected_source": "sample_1.pdf",
+    "answerable": true,
+    "expected_section": "Premature Liquidation and Penalties",
+    "expected_answer_facts": [
+      "1.00%",
+      "zero interest",
+      "7 days"
+    ]
+  },
+  {
+    "question": "How much can I invest in a monthly SIP at minimum?",
+    "expected_source": "sample_1.pdf",
+    "answerable": true,
+    "expected_section": "FinBase Wealth — Mutual Funds & SIP",
+    "expected_answer_facts": [
+      "₹100 per month"
+    ]
+  },
+  {
+    "question": "What happens to interest if I break my FD within seven days?",
+    "expected_source": "sample_1.pdf",
+    "answerable": true,
+    "expected_section": "Premature Liquidation and Penalties",
+    "expected_answer_facts": [
+      "zero interest",
+      "7 days"
+    ]
+  },
+  {
+    "question": "How long does a failed UPI payment reversal take?",
+    "expected_source": "sample_2.pdf",
+    "answerable": true,
+    "expected_section": "Failed Transactions and Auto-Reversal Turnaround Time",
+    "expected_answer_facts": [
+      "T+2 business days"
+    ]
+  },
+  {
+    "question": "What is the UPI limit during the first day after resetting my PIN?",
+    "expected_source": "sample_2.pdf",
+    "answerable": true,
+    "expected_section": "UPI Limits and 24-Hour Security Cooling Period",
+    "expected_answer_facts": [
+      "₹5,000",
+      "first 24 hours after a PIN reset"
+    ]
+  },
+  {
+    "question": "What should I do if a UPI transaction is debited but the receiver did not get it?",
+    "expected_source": "sample_2.pdf",
+    "answerable": true,
+    "expected_section": "Failed Transactions and Auto-Reversal Turnaround Time",
+    "expected_answer_facts": [
+      "T+2 business days",
+      "automatically reversed"
+    ]
+  },
+  {
+    "question": "What is the daily UPI transaction limit?",
+    "expected_source": "sample_2.pdf",
+    "answerable": true,
+    "expected_section": "UPI Limits and 24-Hour Security Cooling Period",
+    "expected_answer_facts": [
+      "₹1,00,000",
+      "20 outbound"
+    ]
+  },
+  {
+    "question": "How are UPI complaints and compensation handled?",
+    "expected_source": "sample_2.pdf",
+    "answerable": true,
+    "expected_section": "Failed Transactions and Auto-Reversal Turnaround Time",
+    "expected_answer_facts": [
+      "₹100 per calendar day",
+      "T+2 business days"
+    ]
+  },
+  {
+    "question": "Does the FinBase Neo credit card have an annual fee?",
+    "expected_source": "sample_3.pdf",
+    "answerable": true,
+    "expected_section": "Master Schedule of Credit Card Fees and Penalties",
+    "expected_answer_facts": [
+      "₹0 (Lifetime Free)"
+    ]
+  },
+  {
+    "question": "What cashback does the Neo credit card provide?",
+    "expected_source": "sample_3.pdf",
+    "answerable": true,
+    "expected_section": "FinBase Neo Credit Card",
+    "expected_answer_facts": [
+      "1.0%",
+      "eligible retail POS",
+      "e-commerce"
+    ]
+  },
+  {
+    "question": "What annual spend waives the Luxe card annual fee?",
+    "expected_source": "sample_3.pdf",
+    "answerable": true,
+    "expected_section": "FinBase Luxe Credit Card",
+    "expected_answer_facts": [
+      "₹1,20,000",
+      "preceding membership year",
+      "₹999"
+    ]
+  },
+  {
+    "question": "What is the foreign currency markup for the Metal credit card?",
+    "expected_source": "sample_3.pdf",
+    "answerable": true,
+    "expected_section": "FinBase Metal Credit Card",
+    "expected_answer_facts": [
+      "1.00%"
+    ]
+  },
+  {
+    "question": "How much is the credit card cash advance fee?",
+    "expected_source": "sample_3.pdf",
+    "answerable": true,
+    "expected_section": "Master Schedule of Credit Card Fees",
+    "expected_answer_facts": [
+      "2.5%",
+      "₹300",
+      "3.49% per month"
+    ]
+  },
+  {
+    "question": "Is the FinBase savings account zero balance?",
+    "expected_source": "sample_4.pdf",
+    "answerable": true,
+    "expected_section": "Account Features and Minimum Balance Terms",
+    "expected_answer_facts": [
+      "zero-balance",
+      "no Minimum Average Balance"
+    ]
+  },
+  {
+    "question": "What interest rate does the savings account pay?",
+    "expected_source": "sample_4.pdf",
+    "answerable": true,
+    "expected_section": "Tiered Savings Account Interest Rate Slabs",
+    "expected_answer_facts": [
+      "3.50%",
+      "6.00%",
+      "7.00%",
+      "credited quarterly"
+    ]
+  },
+  {
+    "question": "What are the ATM withdrawal charges for a savings account?",
+    "expected_source": "sample_4.pdf",
+    "answerable": true,
+    "expected_section": "Electronic Fund Transfer Limits & Charges",
+    "expected_answer_facts": [
+      "5 free",
+      "3 free",
+      "₹21 + 18% GST"
+    ]
+  },
+  {
+    "question": "What is the personal loan processing fee?",
+    "expected_source": "sample_5.pdf",
+    "answerable": true,
+    "expected_section": "Interest Rate Mechanics & Processing Fees",
+    "expected_answer_facts": [
+      "1.5%",
+      "₹1,000",
+      "₹15,000",
+        "18% is applicable"
+    ]
+  },
+  {
+    "question": "What are the foreclosure charges before 24 months?",
+    "expected_source": "sample_5.pdf",
+    "answerable": true,
+    "expected_section": "Foreclosure Charges & Rules",
+    "expected_answer_facts": [
+      "3%",
+      "24 months",
+      "not permitted within the initial 6 months"
+    ]
+  },
+  {
+    "question": "What credit score is needed for a personal loan?",
+    "expected_source": "sample_5.pdf",
+    "answerable": true,
+    "expected_section": "Borrower Eligibility Criteria",
+    "expected_answer_facts": [
+      "720"
+    ]
+  },
+  {
+    "question": "What documents are accepted for KYC?",
+    "expected_source": "sample_6.pdf",
+    "answerable": true,
+    "expected_section": "Officially Valid Documents (OVD) Accepted",
+    "expected_answer_facts": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Indian Passport",
+      "Driving License",
+      "Voter ID Card"
+    ]
+  },
+  {
+    "question": "What are the requirements for Video KYC?",
+    "expected_source": "sample_6.pdf",
+    "answerable": true,
+    "expected_section": "Video KYC Process, Timings, and Prerequisites",
+    "expected_answer_facts": [
+      "original physical PAN card",
+      "blank white sheet",
+      "pen",
+      "GPS"
+    ]
+  },
+  {
+    "question": "How do I report suspected account fraud?",
+    "expected_source": "sample_6.pdf",
+    "answerable": true,
+    "expected_section": "Electronic Fraud & Zero Liability Policy",
+    "expected_answer_facts": [
+      "within 3 calendar days",
+      "zero liability"
+    ]
+  },
+  {
+    "question": "Does FinBase offer a 30-year home loan?",
+    "expected_source": null,
+    "answerable": false,
+    "expected_section": "Unsupported product / out of scope",
+    "expected_answer_facts": []
+  }
+]
