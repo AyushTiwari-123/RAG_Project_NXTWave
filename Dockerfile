@@ -7,9 +7,18 @@ RUN npm run build
 
 FROM python:3.11-slim
 WORKDIR /app
-ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 VECTOR_DB_PATH=/data/chroma
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    VECTOR_DB_PATH=/data/chroma \
+    EMBEDDING_DEVICE=cpu \
+    TOKENIZERS_PARALLELISM=false \
+    OMP_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+# Install the CPU wheel first so sentence-transformers reuses it instead of
+# pulling the much larger CUDA-enabled PyTorch build from the default index.
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch \
+    && pip install --no-cache-dir -r requirements.txt
 COPY . .
 COPY --from=frontend /web/dist ./frontend/dist
 EXPOSE 8000

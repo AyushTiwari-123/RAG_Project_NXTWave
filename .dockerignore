@@ -1,0 +1,13 @@
+.git
+.env
+.venv
+venv
+__pycache__
+.pytest_cache
+frontend/node_modules
+frontend/dist
+storage
+tests
+evaluation
+README.md
+requirements-dev.txt

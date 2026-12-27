@@ -128,7 +128,7 @@ Python 3.11 or newer and Node.js are recommended. The first backend startup may 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 cp .env.example .env
 cd frontend
 npm install
@@ -205,7 +205,7 @@ The manual Gemini review covered one question from each category: FD minimum, fa
 
 ## Automated tests
 
-Run backend tests with:
+Install the development dependencies with `python -m pip install -r requirements-dev.txt`, then run backend tests with:
 
 ```bash
 python -m pytest -q
@@ -229,4 +229,4 @@ The latest local run passed 17 tests. The frontend production build also passed 
 
 ## Deployment
 
-A Dockerfile builds the React frontend and Python backend. The documented start command is `uvicorn main:app --host 0.0.0.0 --port $PORT`. Configure a persistent volume at `VECTOR_DB_PATH`, set the Gemini key as a platform secret, set `APP_ENV=production`, and configure an explicit `CORS_ORIGINS` allowlist. The app has not yet been publicly deployed, so there is no deployment URL to list.
+A Dockerfile builds the React frontend and Python backend. The production image installs CPU-only PyTorch, pins embedding inference to CPU, limits math-library threads, and excludes test-only packages. Embedding batches are limited to eight chunks to reduce peak memory while indexing. The documented start command is `uvicorn main:app --host 0.0.0.0 --port $PORT`. Configure a persistent volume at `VECTOR_DB_PATH`, set the Gemini key as a platform secret, set `APP_ENV=production`, and configure an explicit `CORS_ORIGINS` allowlist. The app has not yet been publicly deployed, so there is no deployment URL to list.

@@ -167,7 +167,7 @@ def build_index(force=False):
         docs=split_pages(pages,path.name)
         if not docs:log.warning('No extractable content in %s',path.name);continue
         ids=[d['id'] for d in docs]
-        embeddings=embedder.encode([d['text'] for d in docs],normalize_embeddings=True,show_progress_bar=False).tolist()
+        embeddings=embedder.encode([d['text'] for d in docs],batch_size=8,normalize_embeddings=True,show_progress_bar=False).tolist()
         metas=[{'source':d['source'],'source_hash':digest,'page':d['page'],'section':d['section'],'category':d['source'].replace('sample_','').replace('.pdf','')} for d in docs]
         collection.upsert(ids=ids,documents=[d['text'] for d in docs],embeddings=embeddings,metadatas=metas)
         log.info('Indexed %s as %s chunks',path.name,len(docs))
